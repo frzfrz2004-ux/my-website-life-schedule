@@ -1,0 +1,9 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>جدول حياتي اليومي</title>
+<style>
+    body { font-family: Arial, sans-serif; text-align: center; background-color: #f0f0f0; }
+    h1 { background-color: #4CAF50; color: white; padding: 20px; }
+    table {
